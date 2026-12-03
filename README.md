@@ -1,1 +1,2 @@
 STUDENT MANGMENT SYSTEM
+version 1.0

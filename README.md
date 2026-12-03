@@ -1,1 +1,1 @@
-# student-system1
+STUDENT MANGMENT SYSTEM
